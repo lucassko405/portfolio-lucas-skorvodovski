@@ -1,0 +1,210 @@
+/* ====== RESETEO ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f7f8fa;
+  color: #222;
+}
+
+/* ====== CONTENEDOR GENERAL ====== */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* ====== NAVBAR ====== */
+header {
+  background: #f7f8fa; /* mismo color que el fondo del cuerpo */
+  padding: 1rem 0;
+}
+
+.navbar {
+  background: #222; /* el color oscuro ahora solo dentro del container */
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 0.4rem 0.7rem;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+a {
+  text-decoration: none;
+  }
+
+.navbar a:hover,
+.navbar a.active {
+  background: #00bcd4;
+}
+
+/* ====== SECCIONES ====== */
+main {
+  padding: 2rem 0;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+h2 {
+  color: #283653;
+  margin-bottom: 1rem;
+}
+
+/* ====== foto ====== */
+.foto {
+  text-align: center;
+  background: linear-gradient(135deg, #00bcd4, #006080);
+  color: white;
+  padding: 3rem 1rem;
+  border-radius: 15px;
+}
+
+.foto-perfil {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 3px solid white;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+button {
+  background: white;
+  color: #006080;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+button:hover {
+  background: #e0f7fa;
+}
+
+/* ====== HABILIDADES ====== */
+.habilidades {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.habilidades div {
+  flex: 1;
+  min-width: 250px;
+}
+
+.habilidades ul {
+  list-style: none;
+}
+
+.habilidades li {
+  background: #e0f7fa;
+  margin: 0.3rem 0;
+  padding: 0.4rem;
+  border-radius: 5px;
+}
+
+/* ====== PROYECTOS ====== */
+.proyectos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+.card h3 {
+  color: #006080;
+}
+
+.btn {
+  display: inline-block;
+  background: #006080;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  margin-top: 0.5rem;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #00bcd4;
+}
+/* ====== CONTACTO ====== */
+#contacto ul {
+  list-style: none;
+  line-height: 2;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 700px) {
+  nav {
+    flex-direction: column;
+  }
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #contacto i {
+  color: #006080;
+  margin-right: 8px;
+}
+
+#contacto ul {
+  list-style: none;
+  padding: 0;
+  line-height: 2;
+  font-size: 1rem;
+}
+
+#contacto a {
+  color: #006080;
+  text-decoration: none;
+}
+
+
+
+}
